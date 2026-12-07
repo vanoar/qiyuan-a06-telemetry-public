@@ -46,3 +46,15 @@
 **/*.sqlite*
 **/*.apk
 **/*.zip
+
+!/history/
+/history/*
+!/history/HistoryActivity.java
+!/history/HistoryStore.java
+!/history/check.py
+!/history/local.js
+!/history/observations.js
+!/history/prepare.py
+!/history/settings.html
+!/history/settings.js
+!/history/trips.js

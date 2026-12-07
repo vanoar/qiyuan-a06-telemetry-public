@@ -1,0 +1,15 @@
+<section id="retention" class="panel" hidden>
+ <h2>Хранение на этом устройстве</h2>
+ <div class="toolbar">
+  <label>Хранить дней <input id="days" type="number" inputmode="numeric" min="1" max="3650" step="1" required></label>
+  <label><input type="checkbox" id="geo"> Записывать координаты в историю</label>
+  <button id="savePolicy">Сохранить</button>
+  <button class="secondary" id="erase">Очистить историю</button>
+ </div>
+ <p class="muted">От 1 до 3650 дней. Старые снимки удаляются при записи и открытии истории. Координаты доступны при разрешённой геолокации. Настройки отправки на сервер независимы.</p>
+ <div id="confirmPolicy" hidden>
+  <p id="consequence"></p>
+  <button id="approve">Подтвердить удаление</button> <button class="secondary" id="reject">Отмена</button>
+ </div>
+</section>
+<p id="storageStatus" role="status"></p>
